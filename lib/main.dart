@@ -1,10 +1,10 @@
 import 'package:flame/experimental.dart';
-import 'package:flutter/material.dart';
 
 import 'package:flame/game.dart';
 import 'package:flame/input.dart';
 
 import 'package:flame/components.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'package:worldxy04/components/playerComponent.dart';
 import 'package:worldxy04/maps/tile_map_component.dart';
